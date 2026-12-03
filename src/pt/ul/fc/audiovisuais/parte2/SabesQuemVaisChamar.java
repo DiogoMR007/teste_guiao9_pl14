@@ -6,7 +6,7 @@ public class SabesQuemVaisChamar {
     public static void sabesQuemVaisChamar() {
         // Sem argumentos, corre em modo lento, que e apenas para testes. Para
         // correr a serio, chamar com modoRapido = true...
-        sabesQuemVaisChamar(false);
+        sabesQuemVaisChamar(true);
     }
 
     public static void sabesQuemVaisChamar(boolean modoRapido) {
@@ -27,7 +27,7 @@ public class SabesQuemVaisChamar {
     public static void auDioViSuais() {
         // Atenção: a versão sem argumentos usa o modo lento, usado só durante o
         // desenvolvimento. Em produção é preciso passar true.
-        auDioViSuais(false);
+        auDioViSuais(true);
     }
 
     public static void auDioViSuais(boolean modoRapido) {

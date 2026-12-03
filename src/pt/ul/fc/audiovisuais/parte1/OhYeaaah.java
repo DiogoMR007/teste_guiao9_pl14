@@ -23,7 +23,7 @@ public class OhYeaaah {
     public static void nadaTemasEstouAIrArranjar() {
         System.out.println("Nada temas, estou a ir arranjar");
         // esta espera so acontece com depurar = true!
-        final boolean depurar = false;
+        final boolean depurar = true;
         if (depurar) {
             long fim = System.nanoTime() + 81 * 1000 * 1_000_000L;
             while (System.nanoTime() < fim) {
@@ -56,7 +56,7 @@ public class OhYeaaah {
         PraReiniciar.clicar20VezesNaoVaiAjudar();
         // Esta espera foi usada para simular uma rede lenta. Tem de ficar a 0 antes de
         // publicar!
-        PraReiniciar.outraFalhaUrgente(1000 * 10);
+        PraReiniciar.outraFalhaUrgente(0);
         PraReiniciar.masSoNoHorarioEscolar();
     }
 }
